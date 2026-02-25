@@ -1,0 +1,15 @@
+aiohttp>=3.9,<4
+websockets>=12,<14
+anthropic>=0.40,<1
+google-genai>=1.0,<2
+pyyaml>=6,<7
+pydantic>=2.5,<3
+numpy>=1.26,<3
+aiosqlite>=0.19,<1
+schwab-py>=1,<2
+structlog>=24,<26
+uvloop>=0.19,<1;platform_system!='Windows'
+
+# Testing
+pytest>=8,<9
+pytest-asyncio>=0.23,<1

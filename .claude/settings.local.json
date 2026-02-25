@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python3.12 -m pip install:*)",
+      "Bash(python3.12 -m pytest:*)",
+      "Bash(python3.12:*)",
+      "Bash(wc:*)",
+      "Bash(chmod:*)",
+      "WebFetch(domain:community.tradovate.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:support.tradovate.com)",
+      "WebFetch(domain:www.quantvps.com)",
+      "WebFetch(domain:www.interactivebrokers.com)",
+      "WebFetch(domain:polygon.io)",
+      "WebFetch(domain:databento.com)",
+      "WebFetch(domain:schwab-py.readthedocs.io)",
+      "Bash(find:*)",
+      "Bash(pip:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python:*)",
+      "Bash(git stash:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:api.search.brave.com)",
+      "WebFetch(domain:api-dashboard.search.brave.com)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./config/config.yaml)",
+      "Read(../config/config.yaml)"
+    ]
+  }
+}
